@@ -3,7 +3,7 @@ module github.com/kthxat/filament
 go 1.25.0
 
 require (
-	github.com/BurntSushi/toml v1.5.0
+	github.com/BurntSushi/toml v1.6.0
 	github.com/GeertJohan/go.rice v1.0.3
 	github.com/dustin/go-humanize v1.0.1
 	github.com/foolin/gin-template v0.0.0-20190415034731-41efedfb393b
