@@ -15,7 +15,7 @@ require (
 	github.com/spf13/viper v1.21.0
 	go.uber.org/multierr v1.11.0
 	golang.org/x/crypto v0.52.0
-	golang.org/x/text v0.44.0
+	golang.org/x/text v0.45.0
 )
 
 require (
